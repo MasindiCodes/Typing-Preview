@@ -1,0 +1,49 @@
+
+
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f0f8ff;
+    margin: 0;
+}
+
+label {
+    font-size: 20px;
+    color: deeppink;
+    margin-bottom: 10px;
+}
+
+input[type="text"] {
+    padding: 10px 15px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    outline: none;
+    width: 250px;
+    transition: all 0.2s;
+}
+
+input[type="text"]:focus {
+    border-color: deeppink;
+    box-shadow: 0 0 8px rgba(255, 20, 147, 0.4);
+}
+
+#par {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #333;
+    min-height: 30px; /* keeps space even when empty */
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: #fff0f5;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: background-color 0.3s;
+}
+
+input[type="text"]:not(:placeholder-shown) + #par {
+    background-color: #ffe6f0; /* slight highlight when text is typed */
+}
